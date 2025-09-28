@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- res/values/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background_color_light</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.Amine</item>
+    </style>
+
+    <!-- Base application theme (Material 3) -->
+    <style name="Theme.Amine" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Material 3 Dynamic Colors (or your defined Material 3 colors) -->
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_light_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_light_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/md_theme_light_tertiary</item> <!-- M3 uses Tertiary -->
+        <item name="colorOnTertiary">@color/md_theme_light_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_light_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_light_onTertiaryContainer</item>
+        <item name="colorError">@color/md_theme_light_error</item>
+        <item name="colorOnError">@color/md_theme_light_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_light_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_light_onErrorContainer</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorOnBackground">@color/md_theme_light_onBackground</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_light_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_light_onSurfaceVariant</item>
+        <item name="colorOutline">@color/md_theme_light_outline</item>
+        <item name="colorSurfaceInverse">@color/md_theme_light_inverseSurface</item>
+        <item name="colorOnSurfaceInverse">@color/md_theme_light_inverseOnSurface</item>
+        <item name="colorPrimaryInverse">@color/md_theme_light_inversePrimary</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item> <!-- This will be handled by DayNight -->
+
+        <!-- Ensure no system ActionBar is drawn, as we use a Toolbar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Player Theme (Fullscreen, NoActionBar) -->
+    <!-- Kept parent as MaterialComponents for broader compatibility if it's an older theme,
+         but consider aligning with M3 if possible. -->
+    <style name="Theme.Amine.Player" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- Colored Themes - Now inheriting from Theme.Amine -->
+    <!-- They will get DayNight behavior and other base attributes from Theme.Amine -->
+    <!-- and only override specific colors. -->
+
+    <!-- Blue Theme -->
+    <style name="Theme.Amine.Blue" parent="Theme.Amine"> <!-- <<== MODIFIED PARENT -->
+        <item name="colorPrimary">@color/blue_500</item>
+        <!-- <item name="colorPrimaryVariant">@color/blue_700</item> --> <!-- M2, consider M3 alternatives or if needed for specific components -->
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <!-- <item name="colorSecondaryVariant">@color/teal_700</item> -->
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- For M3, you might define colorPrimaryContainer, colorSecondaryContainer if different from Theme.Amine -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/blue_700</item> <!-- Example: Explicit status bar for this theme -->
+    </style>
+
+    <!-- Green Theme -->
+    <style name="Theme.Amine.Green" parent="Theme.Amine"> <!-- <<== MODIFIED PARENT -->
+        <item name="colorPrimary">@color/green_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/orange_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/green_700</item>
+    </style>
+
+    <!-- Red Theme -->
+    <style name="Theme.Amine.Red" parent="Theme.Amine"> <!-- <<== MODIFIED PARENT -->
+        <item name="colorPrimary">@color/red_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/blue_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/red_700</item>
+    </style>
+
+    <!-- Orange Theme -->
+    <style name="Theme.Amine.Orange" parent="Theme.Amine"> <!-- <<== MODIFIED PARENT -->
+        <item name="colorPrimary">@color/orange_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/green_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/orange_700</item>
+    </style>
+
+    <!-- Teal Theme -->
+    <style name="Theme.Amine.Teal" parent="Theme.Amine"> <!-- <<== MODIFIED PARENT -->
+        <item name="colorPrimary">@color/teal_700</item> <!-- This is a dark teal -->
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/pink_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/teal_700</item> <!-- Or a darker variant if available -->
+    </style>
+
+    <!-- Pink Theme -->
+    <style name="Theme.Amine.Pink" parent="Theme.Amine"> <!-- <<== MODIFIED PARENT -->
+        <item name="colorPrimary">@color/pink_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/purple_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/pink_700</item>
+    </style>
+</resources>

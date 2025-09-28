@@ -1,0 +1,79 @@
+<resources>
+    <!-- App Information -->
+    <string name="app_name">AminePlayer</string>
+    <string name="nav_header_title">Amine Player</string>
+    <string name="nav_header_subtitle">A Sparux Edition</string>
+    <string name="nav_header_desc">Navigation header for Amine Player</string> <!-- وصف أكثر دقة لرأس القائمة -->
+
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Player Controls - Content Descriptions (for Accessibility) -->
+    <string name="cd_play_pause">Play or pause video</string> <!-- أكثر وصفية -->
+    <string name="cd_skip_forward">Skip forward</string>
+    <string name="cd_skip_back">Skip back</string>
+    <string name="cd_fullscreen">Toggle fullscreen mode</string> <!-- أكثر وصفية -->
+    <string name="cd_lock_controls">Lock or unlock player controls</string> <!-- "Controls" مضافة للوضوح -->
+    <string name="cd_playback_speed">Change playback speed</string> <!-- أكثر وصفية -->
+    <string name="cd_video_thumbnail">Video thumbnail</string> <!-- إذا كانت لديك صور مصغرة -->
+
+    <!-- Menu Items & Titles -->
+    <string name="menu_videos">Videos</string> <!-- تم تغيير الاسم من menu_player ليكون أوضح -->
+    <string name="menu_settings">Settings</string> <!-- اسم قياسي للإعدادات -->
+    <string name="menu_dark_mode">Dark Mode</string> <!-- اسم أوضح من dark_label -->
+    <string name="menu_about">About</string> <!-- شائع في التطبيقات -->
+
+    <!-- Permissions -->
+    <string name="permission_granted">All permissions granted</string>
+    <string name="permission_denied">Some permissions were denied. Certain features might not work.</string> <!-- نص أوضح قليلاً -->
+    <string name="permission_needed_title">Permission Required</string>
+    <string name="permission_needed_message">This app needs certain permissions to function correctly. Please grant them in app settings.</string>
+    <string name="action_go_to_settings">Go to Settings</string>
+
+    <!-- General UI & Messages -->
+    <string name="loading">Loading…</string> <!-- نص تحميل عام -->
+    <string name="video_loading">Loading video…</string> <!-- "جارٍ تحميل الفيديو..." بالإنجليزية -->
+    <string name="error_generic_title">Error</string>
+    <string name="error_generic_message">An unexpected error occurred. Please try again.</string>
+    <string name="error_no_internet">No internet connection. Please check your network.</string>
+    <string name="label_ok">OK</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_yes">Yes</string>
+    <string name="label_no">No</string>
+    <string name="label_retry">Retry</string>
+    <string name="label_search">Search</string>
+    <string name="hint_search_videos">Search videos…</string>
+
+    <!-- Settings Screen (مثلة لنصوص قد تحتاجها لاحقًا) -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_category_general">General</string>
+    <string name="settings_category_appearance">Appearance</string>
+    <string name="settings_category_playback">Playback</string>
+    <string name="settings_item_dark_mode_title">Dark Mode</string>
+    <string name="settings_item_dark_mode_summary_on">Dark mode is enabled</string>
+    <string name="settings_item_dark_mode_summary_off">Dark mode is disabled</string>
+    <string name="settings_item_language_title">Language</string> <!-- إذا أضفت دعم لغات أخرى -->
+    <string name="settings_item_clear_cache_title">Clear Cache</string>
+    <string name="settings_item_clear_cache_summary">Remove cached video data</string>
+    <string name="settings_item_version_title">App Version</string>
+
+    <!-- About Screen (مثلة لنصوص قد تحتاجها لاحقًا) -->
+    <string name="about_title">About AminePlayer</string>
+    <string name="about_version">Version %s</string> <!-- %s سيتم استبدالها برقم الإصدار -->
+    <string name="about_developed_by">Developed by Sparux</string>
+    <string name="about_contact_us">Contact Us</string>
+    <string name="about_privacy_policy">Privacy Policy</string>
+    <string name="about_terms_of_service">Terms of Service</string>
+
+    <!-- strings.xml additions for main.xml menu -->
+    <string name="menu_search_title">Search</string>
+    <string name="menu_sort_title">Sort</string>
+    <string name="menu_sort_name_asc">Sort by Name (A-Z)</string>
+    <string name="menu_sort_name_desc">Sort by Name (Z-A)</string>
+    <string name="menu_sort_date_asc">Sort by Date (Oldest)</string>
+    <string name="menu_sort_date_desc">Sort by Date (Newest)</string>
+
+    <string name="empty_state_no_videos">No videos found.</string>
+
+</resources>
